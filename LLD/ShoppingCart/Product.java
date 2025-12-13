@@ -1,19 +1,19 @@
 package LLD.ShoppingCart;
 
 public class Product {
-    public int id;
+    public String id;
     public String name;
-    public int price;
+    public double price;
     public int inventoryLevel;
 
-    public Product(int id, String name, int price, int inventoryLevel) {
+    public Product(String id, String name, double price, int inventoryLevel) {
         this.id = id;
         this.name = name;
         this.price = price;
         this.inventoryLevel = inventoryLevel;
     }
 
-    public int getId() {
+    public String getId() {
         return id;
     }
 
@@ -21,7 +21,7 @@ public class Product {
         return name;
     }
 
-    public int getPrice() {
+    public double getPrice() {
         return price;
     }
 
@@ -29,7 +29,7 @@ public class Product {
         return inventoryLevel;
     }
 
-    public void setId(int id) {
+    public void setId(String id) {
         this.id = id;
     }
 
@@ -37,11 +37,15 @@ public class Product {
         this.name = name;
     }
 
-    public void setPrice(int price) {
+    public void setPrice(double price) {
         this.price = price;
     }
 
     public void setInventoryLevel(int inventoryLevel) {
         this.inventoryLevel = inventoryLevel;
+    }
+
+    public void updateInventory(int quantityChange) {
+        this.inventoryLevel += quantityChange;
     }
 }
